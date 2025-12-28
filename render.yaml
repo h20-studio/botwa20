@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: h20v20-whatsapp-bot
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: OWNER_NUMBER
+        sync: false
+      - key: BOT_NAME
+        value: H20 [BOT]
+      - key: SESSION_NAME
+        value: session
